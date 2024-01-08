@@ -10,3 +10,8 @@ https://www.npmjs.com/package/react-text-mask
 > Optimization for useSelector
 
 https://redux.js.org/usage/deriving-data-selectors
+
+### JavaScript Issues with Numeric Precision
+> Operating arithmetic operation with floating numbers can cause issues
+
+https://www.avioconsulting.com/blog/overcoming-javascript-numeric-precision-issues 
