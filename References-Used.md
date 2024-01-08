@@ -15,3 +15,4 @@ https://redux.js.org/usage/deriving-data-selectors
 > Operating arithmetic operation with floating numbers can cause issues
 
 https://www.avioconsulting.com/blog/overcoming-javascript-numeric-precision-issues 
+https://www.codemag.com/article/1811041/JavaScript-Corner-Math-and-the-Pitfalls-of-Floating-Point-Numbers
