@@ -1,18 +1,23 @@
-### RTK Project Structure
+## RTK Project Structure
 https://medium.com/@fdikmen/a-redux-toolkit-project-structure-guide-58093baa88a5
-
-### Currency Input Mask
+<br><br>
+## Currency Input Mask
 https://www.npmjs.com/package/react-text-mask
+<br><br>
+## State Selector in Redux
+> _When does useSelector re-render its component?_
 
-### State Selector in Redux
-> When does useSelector re-render its component?
-
-> Optimization for useSelector
+> _Optimization for useSelector -> deriving state from selectors_
 
 https://redux.js.org/usage/deriving-data-selectors
-
-### JavaScript Issues with Numeric Precision
+<br><br>
+## JavaScript Issues with Numeric Precision
 > Operating arithmetic operation with floating numbers can cause issues
 
-https://www.avioconsulting.com/blog/overcoming-javascript-numeric-precision-issues 
+https://www.avioconsulting.com/blog/overcoming-javascript-numeric-precision-issues
 https://www.codemag.com/article/1811041/JavaScript-Corner-Math-and-the-Pitfalls-of-Floating-Point-Numbers
+<br><br>
+## Conditional Rendering
+> Issues with `&&` conditional rendering
+
+https://kentcdodds.com/blog/use-ternaries-rather-than-and-and-in-jsx
