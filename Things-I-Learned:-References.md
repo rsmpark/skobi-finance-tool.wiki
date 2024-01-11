@@ -9,7 +9,7 @@ https://www.npmjs.com/package/react-text-mask
 
 > _Optimization for useSelector -> deriving state from selectors_
 
-https://redux.js.org/usage/deriving-data-selectors
+https://redux.js.org/usage/deriving-data-selectors  
 https://github.com/rsmpark/skobi-finance-tool/issues/32
 <br><br>
 ## JavaScript Issues with Numeric Precision
