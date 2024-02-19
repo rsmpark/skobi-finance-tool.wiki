@@ -5,9 +5,9 @@ https://medium.com/@fdikmen/a-redux-toolkit-project-structure-guide-58093baa88a5
 https://www.npmjs.com/package/react-text-mask
 <br><br>
 ## State Selector in Redux
-> _When does useSelector re-render its component?_
+> When does useSelector re-render its component?
 
-> _Optimization for useSelector -> deriving state from selectors_
+> Optimization for useSelector -> deriving state from selectors
 
 https://redux.js.org/usage/deriving-data-selectors  
 https://github.com/rsmpark/skobi-finance-tool/issues/32
