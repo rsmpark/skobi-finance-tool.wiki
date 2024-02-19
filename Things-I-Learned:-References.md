@@ -22,3 +22,8 @@ https://www.codemag.com/article/1811041/JavaScript-Corner-Math-and-the-Pitfalls-
 > Issues with `&&` conditional rendering
 
 https://kentcdodds.com/blog/use-ternaries-rather-than-and-and-in-jsx
+<br><br>
+## React Dot Notation Components
+> Use cases for dot notation components
+
+https://andreidobrinski.com/blog/react-component-composition-with-dot-notation-exports/
